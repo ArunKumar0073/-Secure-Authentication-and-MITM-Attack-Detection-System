@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0d1117"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome"
+            android:textSize="20sp"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:id="@+id/tvJwt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JWT"
+            android:textColor="#cccccc"
+            android:textSize="12sp"
+            android:layout_marginBottom="10dp"/>
+
+        <Button
+            android:id="@+id/btnScan"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="SCAN NETWORK"/>
+
+        <ProgressBar
+            android:id="@+id/pb"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:layout_gravity="center"/>
+
+        <TextView
+            android:id="@+id/tvScanStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:id="@+id/tvThreat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Threat"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:id="@+id/tvGw"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gateway"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:id="@+id/tvMyIp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My IP"
+            android:textColor="#ffffff"/>
+
+        <TextView
+            android:id="@+id/tvScanMs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scan time"
+            android:textColor="#ffffff"/>
+
+        <LinearLayout
+            android:id="@+id/layoutAlertBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/layoutAlertRows"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutResults"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="LOGOUT"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+</ScrollView>
